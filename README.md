@@ -2,6 +2,8 @@
 
 A small home lab built to practice setting up and securing a Windows domain, then testing it from an attacker's perspective.
 
+> **Status:** The original lab environment no longer exists. The screenshots in this repo are the record of the work.
+
 ## Setup
 
 | What | Used |
