@@ -2,7 +2,7 @@
 
 A small home lab built to practice setting up and securing a Windows domain, then testing it from an attacker's perspective.
 
-> **Status:** The original lab environment no longer exists. The screenshots in this repo are the record of the work.
+> **Status:** Built June 2026, before starting at Penn State. The original lab environment no longer exists. The screenshots in this repo are the record of the work.
 
 ## Setup
 
